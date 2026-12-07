@@ -15,6 +15,10 @@ pub fn fetch_body_str(url: String) -> String {
         .expect("Failed to read response")
 }
 
-pub fn input_AOC_URL(day: u32) -> String {
+pub fn input_aoc_url(day: u32) -> String {
     format!("https://adventofcode.com/2026/day/{day}/input")
+}
+
+pub fn fetch_input(day: u32) -> String {
+    fetch_body_str(input_aoc_url(day))
 }
