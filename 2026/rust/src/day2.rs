@@ -33,7 +33,7 @@ fn total_dist(s: &str) -> i32 {
 }
 
 fn sort_dists(s: &str) -> String {
-    let mut dists: Vec<_> = s.chars()
+    let mut dists: Vec<(i32, char)> = s.chars()
         .map(|t| (dist('r', t), t))
         .collect();
     dists.sort_by_key(|&(d, _)| Reverse(d));
