@@ -1,6 +1,7 @@
 module Main where
 import Day1 (day1, day1')
 import Day2 (day2, day2')
+import Day3 (day3, day3')
 
 main :: IO ()
 main = do
@@ -14,3 +15,8 @@ main = do
     putStrLn $ "Part 1: " ++ show d2p1
     d2p2 <- day2'
     putStrLn $ "Part 2: " ++ show d2p2
+    putStrLn "===== Day 3 ====="
+    d3p1 <- day3
+    putStrLn $ "Part 1: " ++ show d3p1
+    d3p2 <- day3'
+    putStrLn $ "Part 2: " ++ show d3p2
